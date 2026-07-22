@@ -1,5 +1,5 @@
+.env
 venv/
 __pycache__/
-logs/
-.env
-*.pyc
+assets/*.mp3
+logs/*.log

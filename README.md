@@ -1,23 +1,28 @@
-# Assistente de Voz
+# 🎙️ Assistente de Voz com Gemini
 
-Projeto desenvolvido durante as aulas de Python para criação de um assistente de voz.
+Projeto desenvolvido durante as aulas de Python para criação de um assistente de voz utilizando reconhecimento de fala, Inteligência Artificial Gemini e síntese de voz.
 
-## Funcionalidades
+## 📸 Demonstração
 
-- Captura de voz
-- Conversão de voz para texto
-- Integração futura com IA Gemini
-- Conversão de texto para voz
-- Registro de logs
+![Assistente de Voz](screenshots/Assistente_de_voz.png)
 
-## Estrutura
+## 🚀 Funcionalidades
 
-app.py → Arquivo principal
+- 🎤 Captura de voz
+- 📝 Conversão de voz para texto
+- 🤖 Integração com Google Gemini
+- 🔊 Conversão de texto para voz
+- 🧠 Memória de conversa
+- 📋 Registro de logs
 
-services/speech_to_text.py → Reconhecimento de voz
+## 📂 Estrutura
 
-services/ia.py → Integração com IA
+```text
+app.py                         → Arquivo principal
 
-services/text_to_speech.py → Conversão texto → voz
-
-services/logger.py → Logs
+services/
+├── speech_to_text.py          → Reconhecimento de voz
+├── ia.py                      → Integração com Gemini
+├── text_to_speech.py          → Conversão texto → voz
+├── memoria.py                 → Memória da conversa
+└── logger.py                  → Logs
